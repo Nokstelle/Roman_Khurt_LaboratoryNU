@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">NU ordering system</string>
+    <string name="registration_complete">Registration complete</string>
+    <string name="share">Share</string>
+    <string name="share_summary">Share summary</string>
+    <string name="home">Home</string>
+    <string name="show_password">Show Password</string>
+</resources>
